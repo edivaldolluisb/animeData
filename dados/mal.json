@@ -1,6 +1,16 @@
 {
-    "total": 435,
+    "total": 436,
     "animes": [
+        {
+            "Id": 64340,
+            "Nome_jp": "Tempal: Item no Chikara",
+            "Nome_eng": "Overgeared",
+            "Status": "Pretendo Assistir",
+            "Image": "https://cdn.myanimelist.net/images/anime/1386/160022.jpg",
+            "ep": 0,
+            "eps": 12,
+            "score": 0
+        },
         {
             "Id": 60316,
             "Nome_jp": "Busamen Gachi Fighter",
